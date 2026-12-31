@@ -3,6 +3,71 @@
     "name":  "DevTools 官方插件市场",
     "description":  "DevTools 官方与社区插件索引",
     "plugins":  [
-
+                    {
+                        "id":  "devtools.env-manager",
+                        "name":  "软件环境管理",
+                        "version":  "2.2.0",
+                        "description":  "100% 独立 Rust 常驻后端驱动的本机语言运行时扫描、数据库/缓存服务状态监测与控制、PATH 诊断及开发环境变量检查。",
+                        "author":  "DevTools Official",
+                        "category":  "核心环境",
+                        "icon":  "grid",
+                        "kind":  "hybrid",
+                        "platforms":  [
+                                          "windows"
+                                      ],
+                        "openSource":  false,
+                        "distribution":  "precompiled",
+                        "changelog":  "初始发布 软件环境管理 v2.2.0 (Windows x86_64 预编译包)",
+                        "downloads":  {
+                                          "windows":  "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.env-manager-2.2.0/devtools-env-manager-v2.2.0-windows-x86_64.dtplugin"
+                                      },
+                        "checksums":  {
+                                          "windows":  "f641b6e2019f65f0e359baa0d98996eb5aed4b13103aec97e5fe6e3e97f8a2fb"
+                                      }
+                    },
+                    {
+                        "id":  "devtools.ports",
+                        "name":  "端口检测与进程管理",
+                        "version":  "2.0.0",
+                        "description":  "完整自包含的混合插件（Rust 常驻后端 + 独立沙箱 UI）：跨平台扫描本机 TCP 监听端口、终止冲突进程及联动 API 探测。",
+                        "author":  "DevTools Official",
+                        "category":  "网络诊断",
+                        "icon":  "network",
+                        "kind":  "hybrid",
+                        "platforms":  [
+                                          "windows"
+                                      ],
+                        "openSource":  false,
+                        "distribution":  "precompiled",
+                        "changelog":  "初始发布 端口检测与进程管理 v2.0.0 (Windows x86_64 预编译包)",
+                        "downloads":  {
+                                          "windows":  "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.ports-2.0.0/devtools-ports-v2.0.0-windows-x86_64.dtplugin"
+                                      },
+                        "checksums":  {
+                                          "windows":  "0f4021fadb457db97a7dcb73eb2ca1ec1456f05def2eabffbb46bfdf753f7ac6"
+                                      }
+                    },
+                    {
+                        "id":  "devtools.api-debug",
+                        "name":  "API 接口调试工作台",
+                        "version":  "2.0.0",
+                        "description":  "完整自包含的混合插件（Rust 常驻探活后端 + 独立 HTTP 调试 UI）：无 CORS 限制，支持自定义 Header、JSON 格式化与跨插件联动。",
+                        "author":  "DevTools Official",
+                        "category":  "接口开发",
+                        "icon":  "send",
+                        "kind":  "hybrid",
+                        "platforms":  [
+                                          "windows"
+                                      ],
+                        "openSource":  false,
+                        "distribution":  "precompiled",
+                        "changelog":  "初始发布 API 接口调试工作台 v2.0.0 (Windows x86_64 预编译包)",
+                        "downloads":  {
+                                          "windows":  "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.api-debug-2.0.0/devtools-api-debug-v2.0.0-windows-x86_64.dtplugin"
+                                      },
+                        "checksums":  {
+                                          "windows":  "185847ee26bafed1f91e9b56bc408ccc3f81167b36d5f66c7958c4b64ee5411c"
+                                      }
+                    }
                 ]
 }
