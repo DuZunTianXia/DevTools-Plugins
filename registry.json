@@ -5,24 +5,30 @@
     {
       "author": "DevTools Official",
       "category": "核心环境",
-      "changelog": "初始发布 软件环境管理 v2.2.0 (Windows x86_64 预编译包)",
+      "changelog": "发布 软件环境管理 v2.9.0",
       "checksums": {
-        "windows": "f641b6e2019f65f0e359baa0d98996eb5aed4b13103aec97e5fe6e3e97f8a2fb"
+        "linux": "0c35c29671f65e4bd8bb3af3458e63b03418d293b0897bc3ac27150f85b387f6",
+        "macos": "0c35c29671f65e4bd8bb3af3458e63b03418d293b0897bc3ac27150f85b387f6",
+        "windows": "0c35c29671f65e4bd8bb3af3458e63b03418d293b0897bc3ac27150f85b387f6"
       },
-      "description": "100% 独立 Rust 常驻后端驱动的本机语言运行时扫描、数据库/缓存服务状态监测与控制、PATH 诊断及开发环境变量检查。",
-      "distribution": "precompiled",
+      "description": "100% 独立 Rust 常驻后端驱动的软件环境版本与本地服务管理：支持多下载源测速、断点续传下载与 SHA256 校验、多版本切换、本地服务编排与日志实时追踪、环境变量/PATH 诊断与快照回滚、项目级环境匹配。",
+      "distribution": "source",
       "downloads": {
-        "windows": "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.env-manager-2.2.0/devtools-env-manager-v2.2.0-windows-x86_64.dtplugin"
+        "linux": "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.env-manager-2.9.0/devtools-env-manager-v2.9.0-windows-x86_64.dtplugin",
+        "macos": "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.env-manager-2.9.0/devtools-env-manager-v2.9.0-windows-x86_64.dtplugin",
+        "windows": "https://github.com/DuZunTianXia/DevTools-Plugins/releases/download/vdevtools.env-manager-2.9.0/devtools-env-manager-v2.9.0-windows-x86_64.dtplugin"
       },
       "icon": "grid",
       "id": "devtools.env-manager",
       "kind": "hybrid",
       "name": "软件环境管理",
-      "openSource": false,
+      "openSource": true,
       "platforms": [
+        "linux",
+        "macos",
         "windows"
       ],
-      "version": "2.2.0"
+      "version": "2.9.0"
     },
     {
       "author": "DevTools Official",
